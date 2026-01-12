@@ -1,0 +1,10 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java
+target/
+*.class
+
+# OS files
+.DS_Store
