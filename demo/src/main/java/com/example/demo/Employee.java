@@ -215,32 +215,34 @@ public class Employee {
 
     int[] array1 = {23, 34, 45, 67, 89, 98, 76, 54};
 
-//    private void sortingByFrequencyOfChar(String name) {
-//        Stream<Map.Entry<Character, Long>> sortByFreq;
-//        name.toLowerCase().chars()
-//                .filter(c -> !Character.isWhitespace(c))
-//                .mapToObj(c -> (char) c)
-//                .collect(Collectors.groupingBy(
-//                        c -> c, Collectors.counting()
-//                ))
-//                .entrySet()
-//                .stream()
-//                .sorted(Map.Entry.<Character, Long>comparingByValue().reversed())
-//                .forEach(System.out::print);
-//    }
-
-    private void sortingByFrequencyOfChar(String name){
+    private void sortingByFrequencyOfChar(String name) {
+        Stream<Map.Entry<Character, Long>> sortByFreq;
         name.toLowerCase().chars()
-                .filter(c->!Character.isWhitespace(c))
-                .mapToObj(c->(char)c)
+                .filter(c -> !Character.isWhitespace(c))
+                .mapToObj(c -> (char) c)
                 .collect(Collectors.groupingBy(
-                        c->c,Collectors.counting()
+                        c -> c, Collectors.counting()
                 ))
                 .entrySet()
                 .stream()
-                .sorted(Map.Entry.comparingByValue().reversed())
-                .forEach(System.out::println);
+                .sorted(Map.Entry.<Character, Long>comparingByValue().reversed())
+                .forEach(System.out::print);
+        System.out.println("Helloooo");
     }
+
+
+//    private void sortingByFrequencyOfChar(String name){
+//        name.toLowerCase().chars()
+//                .filter(c->!Character.isWhitespace(c))
+//                .mapToObj(c->(char)c)
+//                .collect(Collectors.groupingBy(
+//                        c->c,Collectors.counting()
+//                ))
+//                .entrySet()
+//                .stream()
+//                .sorted(Map.Entry.comparingByValue().reversed())
+//                .forEach(System.out::println);
+//    }
     String name1 = "name";
 
     private void isUniqueCharsInString(String name1) {
